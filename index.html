@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="./styl.css">
 </head>
 <body>
-    <h1>Mi formulario de mi visita turistica</h1>
+    <h1 class="nombre-marca principal">Mi formulario de mi visita turistica</h1>
     <form>
         <div>
             <label for='fullname'>Nombre </label> 
@@ -23,12 +24,27 @@
             <input type="password" id="password">
         </div>
 
-        <p>Aplica como te sientes</p>
-
+        <p>Aplica como te sientes:</p>
+            <nav>
+              <ul>
+                <li>Enojado</li>
+                <li>Triste</li>
+                <li>Feliz</li>
+                <li>Ambivalente</li>
+            </ul>
+            </nav>
 
 
         <p>Que tan satisfecho te sentis con nuestro servicio?</p>
-
+            <nav>
+              <ul>
+                <li>Muy satisfecho</li>
+                <li>satisfecho</li>
+                <li>Me fue indiferente</li>
+                <li>insatifecho</li>
+                <li>Muy insatifecho</li>
+            </ul>
+            </nav>
         <div>
             <label for="comments">Comentarios adiconales</label>
             <textarea id="comments" rows="3" cols="20"></textarea> 
@@ -47,7 +63,9 @@
         </div>
 
         <button type="submit">Enviar</button>
+        
     </form>
+    
 
 </body> 
 </html>
